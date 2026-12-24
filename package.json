@@ -43,7 +43,7 @@
     "@stdlib/assert-is-number-array": "^0.2.3",
     "@stdlib/assert-is-typed-array": "^0.2.3",
     "@stdlib/assert-is-uint64array": "github:stdlib-js/assert-is-uint64array#main",
-    "@stdlib/types": "^0.5.1"
+    "@stdlib/types": "^0.6.0"
   },
   "devDependencies": {
     "@stdlib/array-complex128": "^0.3.2",
